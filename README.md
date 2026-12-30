@@ -1,5 +1,7 @@
 # 🎓 SkillUp - Backend API
 
+> 🚧 **Planning stage.** This repository only contains the project documentation (requirements, tech stack and structure). There is no code yet: everything below describes what is planned.
+
 SkillUp is a scalable and modular backend system for an online learning platform. It supports user management, course content, lesson tracking, payments, and file uploads. Built with a Domain-Driven Design (DDD) architecture, it integrates robust components like Redis, Stripe, MailKit, and Amazon S3.
 
 ---
@@ -13,7 +15,7 @@ SkillUp is a scalable and modular backend system for an online learning platform
 
 ---
 
-## 🚀 Features Overview
+## 🚀 Planned Features
 
 - 🔐 JWT-based authentication (access + refresh tokens)
 - 🎓 Course creation, enrollment, progress tracking
@@ -25,7 +27,7 @@ SkillUp is a scalable and modular backend system for an online learning platform
 
 ---
 
-## 🧰 Tech Stack Highlights
+## 🧰 Planned Tech Stack
 
 - **Backend**: C# (.NET 8), ASP.NET Core
 - **Database**: PostgreSQL
@@ -39,6 +41,8 @@ SkillUp is a scalable and modular backend system for an online learning platform
 ---
 
 ## 🛠️ Getting Started
+
+> Not available yet: the commands below are the planned workflow.
 
 ### Prerequisites
 
